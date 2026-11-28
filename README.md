@@ -84,7 +84,90 @@ The current release focuses on straightforward mining functionality, with additi
 
 Additional platform compatibility is planned for future updates.
 
-## 04 — PROJECT STRUCTURE
+## 04 — BITCOIN WALLET SETUP — EXODUS
+
+To receive Bitcoin mining payouts, you need a Bitcoin receiving address.
+
+We recommend **[Exodus Wallet](https://www.exodus.com/download)**, a self-custody cryptocurrency wallet that supports Bitcoin (BTC).
+
+### DOWNLOAD EXODUS WALLET
+
+<div align="center">
+
+<a href="https://www.exodus.com/download">
+<img src="https://img.shields.io/badge/DOWNLOAD-EXODUS%20WALLET-991B1B?style=for-the-badge" />
+</a>
+
+**Official Download:** https://www.exodus.com/download
+
+</div>
+
+### STEP 01 — INSTALL EXODUS
+
+1. Visit the official Exodus website.
+2. Download Exodus for your device.
+3. Run the installer.
+4. Open Exodus after installation.
+
+### STEP 02 — CREATE YOUR WALLET
+
+1. Open Exodus.
+2. Follow the wallet setup instructions.
+3. Create a new wallet.
+4. Complete the wallet backup process.
+5. Set a strong password if prompted.
+
+### STEP 03 — BACK UP YOUR WALLET
+
+Your 12-word Secret Key is essential for recovering your wallet.
+
+- Write down your 12-word Secret Key in the correct order.
+- Keep it somewhere private and secure.
+- Store your backup offline.
+- Never share it with anyone.
+- Never enter it into mining software or a mining pool.
+
+Official backup guide:
+
+https://www.exodus.com/support/en/articles/8598620-how-do-i-always-have-access-to-my-wallet-with-my-12-word-secret-key
+
+### STEP 04 — GET YOUR BITCOIN RECEIVING ADDRESS
+
+1. Open Exodus.
+2. Navigate to **Wallet**.
+3. Select **Bitcoin (BTC)**.
+4. Select the Bitcoin network if prompted.
+5. Click **Receive**.
+6. Copy your Bitcoin receiving address.
+7. Verify that the selected asset and network are Bitcoin (BTC).
+
+Your Bitcoin receiving address is what you provide to a supported mining pool to receive payouts.
+
+Official receiving guide:
+
+https://www.exodus.com/support/en/articles/8616180-how-do-i-receive-bitcoin-and-crypto-in-exodus
+
+### STEP 05 — CONNECT YOUR WALLET TO YOUR MINING POOL
+
+1. Open your mining pool website or mining configuration.
+2. Find the Bitcoin wallet address or payout address field.
+3. Paste your Exodus Bitcoin receiving address.
+4. Verify the address carefully.
+5. Save your configuration.
+6. Check the mining pool's payout requirements.
+
+**IMPORTANT:** Your mining pool must support Bitcoin (BTC) payouts and accept your wallet address format. Exodus does not automatically connect to your miner or mining pool.
+
+### WALLET SECURITY
+
+- Never share your 12-word Secret Key.
+- Never share your private keys.
+- Never enter your recovery phrase into a mining application.
+- Always verify the Bitcoin receiving address.
+- Use trusted wallet download links only.
+- Check the mining pool's payout threshold and fees.
+
+## 05 — PROJECT STRUCTURE
 
 ```text
 MYSTERIOUS-BITCOIN-MINER/
@@ -107,20 +190,22 @@ MYSTERIOUS-BITCOIN-MINER/
 
 *The configuration directory may contain additional files depending on the release.*
 
-## 05 — SYSTEM REQUIREMENTS
+## 06 — SYSTEM REQUIREMENTS
 
 **Operating System**
+
 - Windows 10 (64-bit)
 - Windows 11 (64-bit)
 
 **Hardware & Connectivity**
+
 - Compatible CPU
 - Active internet connection
 - Adequate system cooling
 - Bitcoin wallet address
 - SHA256d-compatible mining pool
 
-## 06 — INSTALLATION
+## 07 — INSTALLATION
 
 ### METHOD 01 — DOWNLOAD ZIP
 
@@ -160,7 +245,7 @@ cd BITCOIN-MINING
 dir
 ```
 
-## 07 — START MINING
+## 08 — START MINING
 
 ### WINDOWS 10 / 11
 
@@ -188,7 +273,7 @@ START.bat
 
 **IMPORTANT:** Keep the `config` and `engine` folders together with the batch files. Do not move the miner executable or its required DLL files out of the `engine` directory.
 
-## 08 — ENGINE COMPONENTS
+## 09 — ENGINE COMPONENTS
 
 The `engine` directory contains the mining executable and supporting runtime libraries.
 
@@ -203,7 +288,7 @@ The `engine` directory contains the mining executable and supporting runtime lib
 
 Keep the supporting files alongside the mining executable.
 
-## 09 — CONFIGURATION MANAGEMENT
+## 10 — CONFIGURATION MANAGEMENT
 
 **UPCOMING FEATURE**
 
@@ -221,7 +306,7 @@ A dedicated configuration selection system is planned to give users more flexibi
 
 These features are planned for future releases and are not currently available.
 
-## 10 — DEVELOPMENT ROADMAP
+## 11 — DEVELOPMENT ROADMAP
 
 | Development | Status |
 |:---|:---|
@@ -238,7 +323,7 @@ These features are planned for future releases and are not currently available.
 
 *Roadmap items are subject to development and testing.*
 
-## 11 — TROUBLESHOOTING
+## 12 — TROUBLESHOOTING
 
 **START.bat does not launch**
 
@@ -259,6 +344,7 @@ These features are planned for future releases and are not currently available.
 - Check your internet connection.
 - Verify the configured pool address and port.
 - Confirm SHA256d compatibility.
+- Verify that your pool accepts your Bitcoin wallet address.
 
 **Performance problems**
 
@@ -266,7 +352,7 @@ These features are planned for future releases and are not currently available.
 - Avoid excessive CPU thread usage.
 - Maintain adequate system cooling.
 
-## 12 — SECURITY & DISCLAIMER
+## 13 — SECURITY & DISCLAIMER
 
 - Mining rewards are not guaranteed.
 - CPU mining Bitcoin is generally less competitive than specialized ASIC mining.
@@ -274,6 +360,8 @@ These features are planned for future releases and are not currently available.
 - Only use trusted mining software and mining pools.
 - Never share wallet private keys or recovery phrases.
 - Run mining software only on devices you own or are authorized to use.
+- Verify wallet addresses before configuring mining payouts.
+- Exodus is a third-party wallet and is not affiliated with Mysterious Bitcoin Mining.
 
 ---
 
