@@ -63,12 +63,8 @@ The current release focuses on straightforward mining functionality, with additi
 | SHA256d | Mining algorithm | Available |
 | Mining Pool | Pool connectivity | Available |
 | Configuration Directory | Organized configuration files | Available |
-| Quick Startup | Dedicated START.bat launcher | Available |
-| Mining Batch Script | MINING.bat included | Available |
-| Configuration Selection | Interactive configuration options | Coming Soon |
-| CPU Thread Selection | Customize CPU threads | Coming Soon |
-| Pool Selection | Select supported mining pools | Coming Soon |
-| Advanced Settings | Additional mining preferences | Coming Soon |
+| Quick Startup | Dedicated startup launcher | Available |
+| MYSTERIOUS Executable | MYSTERIOUS.exe included | Available |
 
 ## 03 — PLATFORM COMPATIBILITY
 
@@ -78,7 +74,6 @@ The current release focuses on straightforward mining functionality, with additi
 | Windows 11 (64-bit) | Supported |
 | macOS | Coming Soon |
 | Linux | Coming Soon |
-| Android | Coming Soon |
 
 **Current release: Windows only.**
 
@@ -183,9 +178,9 @@ MYSTERIOUS-BITCOIN-MINER/
 │   ├── mysterious miner.exe
 │   └── zlib1.dll
 │
-├── MINING.bat
-├── README.md
-└── START.bat
+├── MYSTERIOUS.exe
+├── START.exe
+└── README.md
 ```
 
 *The configuration directory may contain additional files depending on the release.*
@@ -249,29 +244,29 @@ dir
 
 ### WINDOWS 10 / 11
 
-The primary startup launcher is `START.bat`.
+The primary startup launcher is `START.exe`.
 
 **QUICK START**
 
 1. Open the project directory.
-2. Locate `START.bat`.
+2. Locate `START.exe`.
 3. Double-click the file.
-4. Mysterious Miner will launch.
-5. Monitor the mining output.
+4. The launcher checks for `MYSTERIOUS.exe` and starts it.
+5. The launcher window closes immediately after starting `MYSTERIOUS.exe`; the application continues running independently.
 
 **Command Prompt**
 
 ```cmd
-START.bat
+START.exe
 ```
 
 **PowerShell**
 
 ```powershell
-.\START.bat
+.\START.exe
 ```
 
-**IMPORTANT:** Keep the `config` and `engine` folders together with the batch files. Do not move the miner executable or its required DLL files out of the `engine` directory.
+**IMPORTANT:** Keep `MYSTERIOUS.exe`, `START.exe`, and the `config` and `engine` folders together in the project directory. Do not move the mining engine executable or its required DLL files out of the `engine` directory.
 
 ## 09 — ENGINE COMPONENTS
 
@@ -292,12 +287,8 @@ Keep the supporting files alongside the mining executable.
 
 **UPCOMING FEATURE**
 
-A dedicated configuration selection system is planned to give users more flexibility and control.
-
 **Planned Capabilities**
 
-- CPU thread selection
-- Mining pool selection
 - Bitcoin wallet configuration
 - Mining performance preferences
 - Custom configuration profiles
@@ -313,23 +304,18 @@ These features are planned for future releases and are not currently available.
 | Windows compatibility | Available |
 | Mysterious Miner integration | Available |
 | Organized engine directory | Available |
-| Configuration selection | Planned |
-| CPU thread selection | Planned |
-| Mining pool selection | Planned |
 | macOS compatibility | Planned |
 | Linux compatibility | Planned |
-| Advanced configuration | Planned |
-| Additional improvements | Planned |
 
 *Roadmap items are subject to development and testing.*
 
 ## 12 — TROUBLESHOOTING
 
-**START.bat does not launch**
+**START.exe does not launch**
 
 - Verify that the project was extracted completely.
-- Check that the `engine` directory exists.
-- Verify that `mysterious miner.exe` is present.
+- Check that the `engine` directory and its required files exist.
+- Verify that `MYSTERIOUS.exe` is present in the project root.
 - Check whether Windows Security has quarantined a required file.
 - Ensure all required DLL files are present.
 
